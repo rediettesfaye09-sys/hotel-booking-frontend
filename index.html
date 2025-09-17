@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Mastery|Rediet</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!--font awsome cdn link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<section class="header">
+    <div class="flex">
+        <a href="#home" class="logo">Sun Rise Hotel</a>
+            
+           
+            </a>
+            <div class="boxContainer">
+            <table class="elementsContainer">
+                <tr>
+
+                    <td>
+                        <input type="text" placeholder="search"
+                        class="search">
+                    </td>
+                    <td>
+                        <a href="#"><i class="fas fa-search"></i></a>
+                    </td>
+                </tr>
+            </table>
+            </div>
+       
+        <div id="menu-btn" class="fas fa-bars"></div>
+      
+    </div>
+    <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#reservation">reservation</a>
+        <a href="#gallary">gallary</a>
+       <a href="#contact">contact</a>
+       <a href="#reviews">reviews</a>
+     
+
+
+    </nav>
+</section>
+<!--header section end-->
+
+<!--home section start-->
+<section class="home" id="home">
+
+    <div class="swiper home-slider">
+
+        <div class="swiper-wrapper">
+
+         <div class="box swiper-slide">
+            <img src="images/pexels-thorsten-technoman-109353-338504.jpg" alt="">
+            <div class="flex">
+                <h1>WELCOME!</h1>
+            <a href="#availability" class="btn">check availability</a>
+            </div>
+         </div>
+          
+         <div class="box swiper-slide">
+            <img src="images/pexels-photo-258154.jpeg" alt="">
+            <div class="flex">
+                <h1>foods and drinks</h1>
+            <a href="#reservation" class="btn">check availability</a>
+            </div>
+         </div>
+
+         <div class="box swiper-slide">
+            <img src="images/pexels-photo-261102.jpeg" alt="">
+            <div class="flex">
+                <h1>luxurious halls</h1>
+            <a href="#contact" class="btn">contact us</a>
+            </div>
+         </div>
+         
+        </div>
+
+
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+
+    </div>
+
+
+
+</section>
+<!--home section end-->
+
+
+
+<!--availability section starts-->
+
+<section class="availability" id="availability">
+    <form action="" method="post">
+      
+        <div class="flex">
+            <div class="box">
+             <p>check in <span>*</span></p>
+             <input type="date" name="check_in" class="input" required>
+            </div>
+            <div class="box">
+                <p>check out <span>*</span></p>
+                <input type="date" name="check_out" class="input" required>
+            </div>
+            <div class="box">
+                <p>adults <span>*</span></p>
+                <select name="adults" class="input" required>
+                    <option value="1">1 adult</option>
+                    <option value="1">2 adults</option>
+                    <option value="1">3 adults</option> 
+                    <option value="1">4 adults</option> 
+                    <option value="1">5 adults</option> 
+                    <option value="1">6 adults</option> 
+        </select>
+            </div>
+               <div class="box">
+                <p>childs <span>*</span></p>
+                <select name="childs" class="input" required>
+                    <option value="-">0 child</option>
+                    <option value="1">1 child</option>
+                    <option value="1">2 childs</option> 
+                    <option value="1">3 childs</option> 
+                    <option value="1">4 childs</option> 
+                    <option value="1">5 childs</option> 
+                    <option value="1">6 childs</option> 
+                    
+                 </select>
+             </div>
+             <div class="box">
+                <p>rooms <span>*</span></p>
+                <select name="rooms" class="input" required>
+                    <option value="1">1 room</option>
+                    <option value="1">2 rooms</option> 
+                    <option value="1">3 rooms</option> 
+                    <option value="1">4 rooms</option> 
+                    <option value="1">5 rooms</option> 
+                    <option value="1">6 rooms</option> 
+                    
+                 </select>
+             </div>
+        </div>
+        <input type="submit" value="check availability" name="check" class="btn">
+     
+    </form>
+</section>
+<!--availability section end-->
+
+<!--about section start-->
+
+<section class="about" id="about">
+    <div class="row">
+        <div class="image">
+           <img src="images/waiter_PNG39.png" alt="">
+        </div>
+        <div class="content">
+            <h3>best staff</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe porro deleniti ab vel esse 
+                Blanditiis est temporibus tempora eveniet</p>
+                 <a href="#reservation" class="btn">make a reservation</a>
+        </div>
+    </div>
+     
+    <div class="row revers">
+        <div class="image">
+           <img src="images/waiter-stylish-uniform-carrying-exquisite-260nw-2472320977.webp" alt="">
+        </div>
+        <div class="content">
+            <h3>best foods</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe porro deleniti ab vel esse 
+                Blanditiis est temporibus tempora eveniet</p>
+                <a href="#contact" class="btn">contact us</a>
+        </div>
+    </div>
+     
+    <div class="row">
+        <div class="image">
+           <img src="images/man-woman-relaxing-swimming-pool-260nw-2342698767.webp" alt="">
+        </div>
+        <div class="content">
+            <h3>swimming pool</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe porro deleniti ab vel esse 
+                Blanditiis est temporibus tempora eveniet</p>
+                <a href="#availability" class="btn"> check availability</a>
+        </div>
+    </div>
+
+    
+</section>
+<!--about section end-->
+
+<!--services section starts-->
+<section class="services" id="services">
+    <h1 class="heading">Our Services</h1>
+    <div class="box-container">
+
+        <div class="box">
+            <i class="fas fa-utensils fa-3x"></i>
+            <h3>Food & Drinks</h3>
+            <p>Delicious meals and refreshing beverages served in our restaurant and bar.</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-sun fa-3x"></i>
+            <h3>Outdoor Dining</h3>
+            <p>Enjoy your meals in our beautiful outdoor dining area with scenic views.</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-car fa-3x"></i>
+            <h3>Parking & Shuttle</h3>
+            <p>Safe parking facilities and shuttle services for convenient travel.</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-swimming-pool fa-3x"></i>
+            <h3>Swimming Pool</h3>
+            <p>Relax and unwind in our clean and well-maintained swimming pool.</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-water fa-3x"></i>
+            <h3>Beach View</h3>
+            <p>Rooms with stunning beach views to enjoy the sunrise and sunset.</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-wifi fa-3x"></i>
+            <h3>Free Wi-Fi</h3>
+            <p>Stay connected with high-speed internet access throughout the hotel.</p>
+        </div>
+
+    </div>
+</section>
+
+<!--services section ends-->
+
+  <section class="room" id="room">
+    <h1 class="heading">our room</h1>
+
+    <div class="swiper room-slider">
+
+   <div class="swiper-wrapper">
+
+       <div class="swiper-slide slide">
+          <div class="image">
+            <span class="price">$15.99/night</span>
+          <video src="images/video.mp4" autoplay muted loop></video>
+            <a href="#" class="fas fa-shopping-cart"></a>
+          </div>
+          <div class="content">
+            <h3>exclusive room</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo velit.</p>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+            </div>
+            <a href="#" class="btn">book now</a>
+       </div>
+   </div>
+
+   <div class="swiper-slide slide">
+    <div class="image">
+      <span class="price">$15.99/night</span>
+      <img src="images/pexels-photo-164595.jpeg" alt="">
+      <a href="#" class="fas fa-shopping-cart"></a>
+    </div>
+    <div class="content">
+      <h3>exclusive room</h3>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo velit.</p>
+      <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+      </div>
+      <a href="#" class="btn">book now</a>
+ </div>
+</div>
+
+<div class="swiper-slide slide">
+    <div class="image">
+      <span class="price">$15.99/night</span>
+      <img src="images/pexels-photo-271624.webp" alt="">
+      <a href="#" class="fas fa-shopping-cart"></a>
+    </div>
+    <div class="content">
+      <h3>exclusive room</h3>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo velit.</p>
+      <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+      </div>
+      <a href="#" class="btn">book now</a>
+ </div>
+</div>
+
+<div class="swiper-slide slide">
+    <div class="image">
+      <span class="price">$15.99/night</span>
+      <img src="images/pexels-photo-1579253.webp" alt="">
+      <a href="#" class="fas fa-shopping-cart"></a>
+    </div>
+    <div class="content">
+      <h3>exclusive room</h3>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo velit.</p>
+      <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+      </div>
+      <a href="#" class="btn">book now</a>
+ </div>
+</div>
+
+<div class="swiper-slide slide">
+    <div class="image">
+      <span class="price">$15.99/night</span>
+      <img src="images/pexels-photo-1579253.webp" alt="">
+      <a href="#" class="fas fa-shopping-cart"></a>
+    </div>
+    <div class="content">
+      <h3>exclusive room</h3>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo velit.</p>
+      <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+      </div>
+      <a href="#" class="btn">book now</a>
+ </div>
+</div>
+    </div>
+    <div class="swiper-pagination"></div>
+    </div>
+  </section>
+  
+  <h1 class="heading">our Gallary</h1>
+      <section class="gallary" id="gallary">
+        
+
+        <div class="slider">
+            <span style="--i:1;"><img src="images/bartender-man-happy-portrait-counter-260nw-2475777567.webp" alt=""></span>
+            <span style="--i:2;"><img src="images/pexels-photo-1457847.webp" alt=""></span>
+            <span style="--i:3;"><img src="images/pexels-photo-164595.jpeg" alt=""></span>
+            <span style="--i:4;"><img src="images/pexels-photo-258154.jpeg" alt=""></span>
+            <span style="--i:5;"><img src="images/pexels-photo-260922.jpeg" alt=""></span>
+            <span style="--i:6;"><img src="images/pexels-photo-271624.webp" alt=""></span>
+            <span style="--i:7;"><img src="images/pexels-photo-70441.jpeg" alt=""></span>
+            <span style="--i:8;"><img src="images/pexels-thorsten-technoman-109353-338504.jpg" alt=""></span>
+        </div>
+      </section>
+
+<!--gallary ends-->
+
+<!--reservation section start-->
+<section class="reservation" id="reservation">
+    <h1 class="heading">Book Your Stay</h1>
+    <div class="reservation-container">
+        <div class="reservation-info">
+            <h3>Why Choose Us?</h3>
+            <p>Experience luxury and comfort with our exclusive rooms, top-notch service, and beautiful surroundings. Reserve your room now and enjoy a memorable stay!</p>
+            <ul>
+                <li>Spacious Rooms</li>
+                <li>Swimming Pool & Spa</li>
+                <li>24/7 Room Service</li>
+                <li>Delicious Dining Options</li>
+            </ul>
+        </div>
+        <div class="reservation-form">
+            <form action="" method="post">
+                <div class="flex-reserve">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="flex-reserve">
+                    <input type="date" name="check_in" placeholder="Check In" required>
+                    <input type="date" name="check_out" placeholder="Check Out" required>
+                </div>
+
+                <div class="flex-reserve">
+                    <input type="number" name="rooms" min="1" placeholder="Number of Rooms" required>
+                    <input type="number" name="adults" min="1" placeholder="Number of Adults" required>
+                </div>
+
+                <div class="flex-reserve">
+                    <input type="number" name="children" min="0" placeholder="Number of Children">
+                    <select name="room_type" required>
+                        <option value="">Select Room Type</option>
+                        <option value="single">Single Room</option>
+                        <option value="double">Double Room</option>
+                        <option value="suite">Suite</option>
+                    </select>
+                </div>
+
+                <textarea name="requests" placeholder="Special Requests (Optional)"></textarea>
+                <button type="submit" class="btn-reserve">Reserve Now</button>
+            </form>
+        </div>
+    </div>
+</section>
+<!--reservation section end-->
+
+
+
+  <!--reviews section start-->
+<section class="reviews" id="reviews">
+    <h1 class="heading">customer reviews</h1>
+    <div class="swiper review-slider">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide box">
+                <img src="images/customer1.jpg" alt="">
+                <h3>John Doe</h3>
+                <p>"Amazing experience! The staff was super friendly and the room was perfect."</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="images/customer1.jpg" alt="">
+                <h3>John Doe</h3>
+                <p>"Amazing experience! The staff was super friendly and the room was perfect."</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="images/customer1.jpg" alt="">
+                <h3>John Doe</h3>
+                <p>"Amazing experience! The staff was super friendly and the room was perfect."</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="images/customer2.jpg" alt="">
+                <h3>Jane Smith</h3>
+                <p>"The food and pool area were incredible! Highly recommend this hotel."</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="images/customer3.jpg" alt="">
+                <h3>Michael Lee</h3>
+                <p>"Very clean rooms and excellent customer service. Will visit again!"</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    <i class="far fa-star"></i>
+                </div>
+            </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+    </div>
+</section>
+<!--reviews section end-->
+
+
+
+<!--contact section start-->
+<section class="contact" id="contact">
+    <h1 class="heading">contact us</h1>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="flex">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+        </div>
+        <input type="text" name="subject" placeholder="Subject" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <input type="submit" value="Send Message" class="btn">
+    </form>
+</section>
+<!--contact section end-->
+
+<!--footer section start-->
+<section class="footer">
+    <div class="box-container">
+        <div class="box">
+            <h3>quick links</h3>
+            <a href="#home">home</a>
+            <a href="#about">about</a>
+            <a href="#home">reservation</a>
+            <a href="#gallary">gallary</a>
+            <a href="#contact">contact</a>
+            <a href="#reviews">reviews</a>
+        </div>
+
+        <div class="box">
+            <h3>contact info</h3>
+            <p><i class="fas fa-phone"></i> +123-456-7890</p>
+            <p><i class="fas fa-envelope"></i> info@sunrisehotel.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> Addis Ababa, Ethiopia</p>
+        </div>
+
+        <div class="box">
+            <h3>follow us</h3>
+            <a href="#"><i class="fab fa-facebook-f"></i> facebook</a>
+            <a href="#"><i class="fab fa-twitter"></i> twitter</a>
+            <a href="#"><i class="fab fa-instagram"></i> instagram</a>
+            <a href="#"><i class="fab fa-linkedin"></i> linkedin</a>
+        </div>
+    </div>
+    <p class="credit">© 2025 Sun Rise Hotel. All rights reserved.</p>
+</section>
+<!--footer section end-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!--custom js file link-->
+<script src="script.js"></script>
+
+</body>
+</html>
